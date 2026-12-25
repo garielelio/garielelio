@@ -19,6 +19,12 @@ Welcome to my GitHub account! I am delighted that you are here. This is where I 
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![CodePen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)
 
+## Team Projects 🤝
+- **[Grouply Mobile App](https://github.com/Groouply/Grouply-Mobile)** (team of 4): plan group events and track shared expenses. *Flutter, Dart, Firebase, Supabase, Gemini API*
+- **[Credit Card Fraud Detection with Machine Learning](https://github.com/vedantkanabar/Data-Science-Project)** (team of 5): compares resampling methods and classification models on 1.3M+ transactions. *Python, scikit-learn, imbalanced-learn*
+- **[Predicting Country Happiness Scores with Machine Learning](https://github.com/vedantkanabar/Computer-Intelligence-Project)** (team of 3): uses development, economic and freedom data to predict national happiness scores. *Python, scikit-learn*
+##
+
 ## Activity 📈
 ![Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=garielelio&theme=github_dark)
 
